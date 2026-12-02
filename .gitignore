@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+dist/
+build/
+coverage/
+
+# Python Virtual Environments & Caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Datasets - NEVER commit APTOS raw data or processed images
+APTOS dataset/
+*.png
+*.jpg
+*.jpeg
+*.csv
+!backend/tests/*.csv
+
+# Model Checkpoints, Weights & ONNX Artifacts
+*.pth
+*.pt
+*.onnx
+*.onnx.data
+*.bin
+artifacts/models/*.pth
+artifacts/models/*.pt
+artifacts/models/*.onnx
+artifacts/models/*.onnx.data
+artifacts/evaluation/
+
+# SQLite Database & Uploads
+backend/*.db
+backend/uploads/
+*.sqlite3
+*.db
+
+# Local Scratch / Waste & Temporary Documents
+waste/
+*.log
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

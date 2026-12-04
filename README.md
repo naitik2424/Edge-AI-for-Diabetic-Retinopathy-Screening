@@ -12,6 +12,11 @@ An offline-first, privacy-preserving deep learning screening platform that class
 **Team:** Ritik Kumar (`2410030884`), Satyam Kumar (`2410030878`), Naitik Kumar (`2410030859`), Pushkar Kumar (`2410030818`)
 
 ---
+## 🌐 Live Demo
+
+**Try DR Screen:** https://edge-ai-for-diabetic-retinopathy-sc.vercel.app/
+
+Explore the screening interface, prediction workflow, dashboard, screening history, and model information.
 
 ## 🩺 Five Retinal Severity Classes (ICDR Scale)
 

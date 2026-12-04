@@ -35,6 +35,8 @@ artifacts/models/*.pt
 artifacts/models/*.onnx
 artifacts/models/*.onnx.data
 artifacts/evaluation/
+!artifacts/models/mobilenet_fp32.onnx
+!artifacts/models/mobilenet_fp32.onnx.data
 
 # SQLite Database & Uploads
 backend/*.db
